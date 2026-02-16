@@ -1,0 +1,14 @@
+## Interface: 120000, 120001
+## Title: QuickAccess
+## Notes: Quick access action bar for Cooldown Manager, Macros, and Click Casting
+## Category: Utility
+## Author: Twofox
+## Version: 1.0.0
+## RequiredDeps:
+## X-Curse-Project-ID: 999999
+## SavedVariables: QuickAccessDB
+
+# lib
+embeds.xml
+
+QuickAccess.lua
